@@ -1,0 +1,6 @@
+grade-system
+grade-system.exe
+build/
+*.o
+*.obj
+.DS_Store
